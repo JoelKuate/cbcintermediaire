@@ -1,0 +1,967 @@
+CODE_NACE;NOM_CODE_NACE
+0000;pas connu
+0001;enfant, écolier, étudiant
+0002;femme au foyer, homme au foyer
+0003;autre revenu de remplacement
+0004;retraite (particulier)
+0005;sans emploi, demandeur d'emploi
+0006;rentier
+0007;retraité (PME)
+0008;travailleur
+0009;employé
+0010;religieux et celui qui cultive un culte
+0011;militaire de carrière
+0012;fonctionnaire européen
+0013;fonctionnaire OTAN-SHAPE
+0014;agent diplomatique et consulaire
+0015;représentation diplomatique
+0016;administrateur de sociétés
+0017;associé non actif dans une société à option
+0018;gérant
+0019;membre de famille aidant activité indépendante
+0020;profession médicale, exercée sous statut de salarié
+0021;culture de céréales (à l'exception du riz), de légumineuses et de graines oléagineuses
+0022;culture du riz
+0023;culture de légumes, de melons, de racines et de tubercules
+0024;culture de la canne à sucre
+0025;culture du tabac
+0026;culture de plantes à fibres
+0027;culture de fleurs
+0028;autres culture non permanentes n.c.a.
+0029;culture de la vigne
+0030;culture de fruits tropicaux et subtropicaux
+0031;culture d'agrumes
+0032;culture de fruits à pépins et à noyau
+0033;culture d'autres fruits d'arbres ou d'arbustes et de fruits à coque
+0034;culture de fruits oléagineux
+0035;culture de plantes à boissons
+0036;culture de plantes à épices, aromatiques, médicinales et pharmaceutiques
+0037;autres cultures permanentes
+0038;exploitation de pépinières, sauf pépinières forestières
+0039;autre reproduction de plantes
+0040;élevage de vaches laitières
+0041;élevage d'autres bovins et de buffles
+0042;élevage de chevaux et d'autres équidés
+0043;élevage de chameaux et d'autres camélidés
+0044;élevage d'ovins et de caprins
+0045;élevage de porcs reproducteurs
+0046;élevage de porc à l'engrais
+0047;élevage de poules
+0048;production d'oeufs de volailles
+0049;élevage de volailles, sauf poules
+0050;élevage d'autres animaux
+0051;culture et élevage associés
+0052;activités de soutien aux cultures
+0053;activités de soutien à la production animale
+0054;traitement primaire des récoltes
+0055;traitement de semances
+0056;chasse, piégeage et services annexes
+0057;sylviculture
+0058;exploitation forestière
+0059;récolte de produits forestiers non ligneux poussant à l'état sauvage
+0060;services de soutien à l'exploitation forestière
+0061;pèche en mer
+0062;pèche en eau douce
+0063;aquaculture en mer
+0064;aquaculture en eau douce
+0065;extraction de houille
+0066;extraction de lignite
+0067;extraction de pétrole brut
+0068;extraction de gaz naturel
+0069;extraction de minerais de fer
+0070;extraction de minerais d'uranium et de thorium
+0071;extraction d'autres minerais de métaux non ferreux
+0072;extraction de pierres ornementales et de construction
+0073;extraction de pierres calcaires, de gypse, de craie et d'ardoise
+0074;extraction de gravier
+0075;extraction de sable
+0076;extraction d'argiles et de kaolin
+0077;extraction des minéraux chimiques et d'engrais minéraux
+0078;extraction de tourbe
+0079;production de sel
+0080;autres activités extractives
+0081;activités de soutien à l'extraction d'hydrocarbures
+0082;activités de soutien aux autres industries extractives
+0083;transformation et conservation de la viande de boucherie, à l'exclusion de la viande de volaille
+0084;transformation et conservation de la viande de volaille
+0085;préparation de produits à base de viande ou de viande de volaille
+0086;transformation et conservation de poisson, de crustacés et de mollusques
+0087;transformation et conservation de pommes de terre, sauf fabrication de préparations surgelées
+0088;prod. prépar. surgelées à base de pommes de terre
+0089;préparation de jus de fruits et de légumes
+0090;transformation et conservation de légumes, sauf fabrication de légumes surgelés
+0091;transformation et conservation de fruits, sauf fabrication de fruits surgelés
+0092;fabrication de légumes et de fruits surgelés
+0093;fabrication d'huiles et de graisses
+0094;fabrication de margarine et de graisses comestibles similaires
+0095;exploitation de laiteries et fabrication de fromage
+0096;fabrication de glaces de consommation
+0097;travail des grains
+0098;fabrication de produits amylacés
+0099;fabrication industrielle de pain et de pâtisserie fraîche
+0100;fabrication artisanale de pain et de pâtisserie fraîche
+0101;fabrication de biscuits, de biscottes et de pâtisseries de conservation
+0102;fabrication de pâtes alimentaires
+0103;fabrication de sucre
+0104;fabrication de cacao, de chocolat et de produits de confiserie
+0105;transformation du thé et du café
+0106;fabrication de condiments et d'assaisonnements
+0107;fabrication de plats préparés
+0108;fabrication d'aliments homogénéisés et diététiques
+0109;fabrication d'autres produits alimentaires n.c.a.
+0110;fabrication d'aliments pour le bétail
+0111;fabrication d'aliments pour animaux de compagnie
+0112;production de boissons alcooliques distillées
+0113;production de vin (de raisin)
+0114;production de cidre et de vins d'autres fruits
+0115;production d'autres boissons fermentées non distillées
+0116;production de bière
+0117;production de malt
+0118;industrie des eaux minérales et autres eaux embouteillées et des boissons rafraîchissantes
+0119;fabrication de produits à base de tabac
+0120;préparation de fibres textiles et filature
+0121;tissage
+0122;ennoblissement textile
+0123;fabrication d'étoffes à mailles
+0124;fabrication de linge de lit et de table et d'articles textiles à usage domestique
+0125;fabrication d'autres articles textiles confectionnés, sauf habillement
+0126;fabrication de tapis et moquettes
+0127;ficellerie, corderie, fabrication de filets
+0128;fabrication de non-tissés, sauf habillement
+0129;fabrication d'autres textiles techniques et industriels
+0130;fabrication d'autres textiles n.c.a.
+0131;fabrication de vêtements en cuir
+0132;fabrication de vêtements de travail
+0133;fabrication d'autres vêtements de dessus
+0134;fabrication de vêtements de dessous
+0135;fabrication de chapeaux et de bonnets
+0136;fabrication d'autres vêtements et accessoires n.c.a.
+0137;fabrication d'articles en fourre
+0138;fabrication d'articles chaussants à mailles
+0139;fabrication d'autres articles à mailles
+0140;"apprêt et tannage des cuirs; préparation et teinture des fourrures"
+0141;fabrication d'articles de voyage, de maroquinerie et de sellerie
+0142;fabrication de chaussures
+0143;sciage et rabotage du bois
+0144;fabrication de placage et de panneaux de bois
+0145;fabrication de parquets assemblés
+0146;fabrication de charpentes et d'autres menuiseries
+0147;fabrication d'emballages en bois
+0148;fabrication d'objets divers en bois
+0149;fabrication d'objets en liège, vannerie et sparterie
+0150;fabrication de pâte à papier
+0151;fabrication de papier et de carton
+0152;fabrication de papier et de carton ondulés et d'emballages en papier ou en carton
+0153;fabrication d'articles en papier à usage sanitaire ou domestique
+0154;fabrication d'articles de papeterie
+0155;fabrication de papiers peints
+0156;fabrication d'autres articles en papier ou en carton
+0157;imprimerie de journaux
+0158;autre imprimerie (labeur)
+0159;activités de prépresse
+0160;reliure et activités annexes
+0161;reproduction d'enregistrements
+0162;cokefaction
+0163;raffinage de pétrole
+0164;fabrication de gaz industriels
+0165;fabrication de colorants et de pigments
+0166;fabrication d'autres produits chimiques inorganiques de base
+0167;fabrication d'autres produits chimiques organiques de base
+0168;fabrication de produits azotés et d'engrais
+0169;fabrication de matières plastiques de base
+0170;fabrication de caoutchouc synthétique
+0171;fabrication de produits agrochimiques
+0172;fabrication de peintures, de vernis, d'encres et de mastics
+0173;fabrication de savons et de détergents
+0174;fabrication de produits d'entretien
+0175;fabrication de parfums et de produits de toilette
+0176;fabrication d'explosifs
+0177;fabrication de colles
+0178;fabrication d'huiles essentielles
+0179;fabrication d'autres produits chimiques n.c.a.
+0180;fabrication de fibres artificielles ou synthétiques
+0181;fabrication de produits pharmaceutiques de base
+0182;fabrication de médicaments
+0183;fabrication d'autres produits pharmaceutiques
+0184;fabrication et rechapage de pneumatiques
+0185;fabrication d'autres articles en caoutchouc
+0186;fabrication de plaques, feuilles, tubes et profilés en matières plastiques
+0187;fabrication d'emballages en matières plastiques
+0188;fabrication d'éléments en matières plastique pour construction
+0189;fabrication d'autres articles en matières plastiques
+0190;fabrication de verre plat
+0191;façonnage et transformation du verre plat
+0192;fabrication de verre creux
+0193;fabrication de fibres de verre
+0194;fabrication et façonnage d'autres articles en verre, y compris verre technique
+0195;fabrication de produits réfractaires
+0196;fabrication de carreaux en céramique
+0197;fabrication de briques
+0198;fabrication de tuiles, de carrelages et d'autres produits de construction en terre cuite
+0199;fabrication d'articles céramiques à usage domestique ou ornemental
+0200;fabrication d'appareils sanitaires en céramique
+0201;fabrication d'isolateurs et de pièces isolantes en céramique
+0202;fabrication d'autres produits céramiques à usage technique
+0203;fabrication d'autres produits céramiques
+0204;fabrication de ciment
+0205;fabrication de chaux et de plâtre
+0206;fabrication d'éléments en béton pour la construction
+0207;fabrication d'éléments en plâtre pour la construction
+0208;fabrication de béton prêt à l'emploi
+0209;fabrication de mortiers et de bétons secs
+0210;fabrication d'ouvrages en fibre-ciment
+0211;fabrication d'autres ouvrages en béton, en ciment ou en plâtre
+0212;taille, façonnage et finissage de pierres
+0213;fabrication de produits abrasifs
+0214;fabrication d'autres produits minéraux non métalliques n.c.a.
+0215;sidérurgie
+0216;fabrication de tubes, de tuyaux, de profilés creux et d'accessoires correspondants en acier
+0217;étirage à froid de barres
+0218;laminage à froid de feuillards
+0219;profilage à froid par formage ou pliage
+0220;tréfilage à froid
+0221;production de métaux précieux
+0222;métallurgie de l'aluminium
+0223;métallurgie du plomb, du zinc ou de l'étain
+0224;métallurgie du cuivre
+0225;métallurgie des autres métaux non ferreux
+0226;élaboration et transformation de matières nucléaires
+0227;fonderie de fonte
+0228;fonderie d'acier
+0229;fonderie de métaux légers
+0230;fonderie d'autres métaux non ferreux
+0231;fabrication de constructions métalliques
+0232;fabrication de charpentes et menuiseries métalliques
+0233;fabrication de radiateurs et de chaudières pour le chauffage central
+0234;fabrication d'autres réservoirs, citernes et conteneurs métalliques
+0235;fabrication de générateurs de vapeur, à l'exception des chaudières pour le chauffage central
+0236;fabrication d'armes et de munitions
+0237;forge
+0238;"emboutissage, estampage et profilage des métaux; métallurgie des poudres"
+0239;traitement et revêtement des métaux
+0240;usinage
+0241;fabrication de coutellerie
+0242;fabrication de serrures
+0243;fabrication de moules et de modèles
+0244;fabrication d'outillage, à l'exclusion des moules et des modèles
+0245;fab. de fûts et emballages similaires en métaux
+0246;fabrication d'emballages métalliques légers
+0247;fabrication d'articles en fils métalliques, de chaînes et de ressorts
+0248;fabrication de boulons, de vis et d'écrous
+0249;fabrication d'articles métalliques à usage ménager et sanitaire
+0250;fabrication d'autres articles métalliques, n.d.a.
+0251;fabrication de composants électroniques
+0252;fabrication de cartes électroniques assemblées
+0253;fabrication d'ordinateurs et d'équipements périphériques
+0254;fabrication d'équipements de communication
+0255;fabrication de produits électroniques grand public
+0256;fabrication d'instruments et d'appareils de mesure, d'essai et de navigation
+0257;horlogerie
+0258;fabrication d'équipements d'irradiation médicale, d'équipements électromédicaux et électrothérapeut.
+0259;fabrication de matériels optiques et photographiques
+0260;fabrication de supports magnétiques et optiques
+0261;fabrication de moteurs, génératrices et transformateurs électriques
+0262;fab. matériel de distribution et commandes électr.
+0263;fabrication de piles et d'accumulateurs
+0264;fabrication de câbles de fibres optiques
+0265;fabrication d'autres fils et de câbles électroniques ou électriques
+0266;fabrication de matériel d'installation électrique
+0267;fabrication de lampes
+0268;fabrication d'appareils d'éclairage
+0269;fabrication d'appareils électroménagers
+0270;fabrication d'appareils ménagers non électriques
+0271;fabrication d'autres matériels électriques
+0272;fabrication de moteurs et de turbines, à l'exception des moteurs d'avions, de véhicules automobiles
+0273;fabrication d'équipements hydrauliques et pneumatiques
+0274;fabrication d'autres pompes et de compresseurs
+0275;fabrication d'autres articles de robinetterie
+0276;fabrication d'engrenages et d'organes mécaniques de transmission
+0277;fabrication de fours et de brûleurs
+0278;fabrication de matériel de levage et de manutention
+0279;fabrication de machines et d'équipements de bureau (excl. ordinateurs et équipements périphériques)
+0280;fabrication d'outillage portatif à moteur incorporé
+0281;fabrication d'équipements aérauliques et frigorifiques industriels
+0282;fabrication d'équipements d'emballage
+0283;fabrication d'appareils de pesage
+0284;fabrication d'appareils de projection de matières liquides ou en poudre
+0285;fab. de machines automatiques de vente de produits
+0286;fabrication d'appareils de filtrage
+0287;fabrication de nettoyeurs à haute pression, matériel industriel de nettoyage au sable et similaires
+0288;fabrication d'autres machines à usage général n.d.a.
+0289;fabrication de machines agricoles et forestières
+0290;fabrication de machines-outils pour le travail des métaux
+0291;fabrication d'autres machines-outils
+0292;fabrication de machines pour la métallurgie
+0293;fabrication de machines pour l'extraction ou la construction
+0294;fabrication de machines pour l'industrie agro-alimentaire
+0295;fabrication de machines pour les industries textiles
+0296;fabrication de machines pour les industries du papier et du carton
+0297;fabrication de machines pour le travail du caoutchouc et des matières plastiques
+0298;fabrication d'autres machines d'usage spécifique n.c.a.
+0299;construction et assemblage de véhicules automobiles
+0300;fabrication de carrosseries de véhicules automobiles
+0301;fabrication de remorques, de semi-remorques et de caravanes
+0302;fabrication d'équipements électriques et électroniques pour véhicules automobiles
+0303;fabrication d'autres équipements pour véhicules automobiles
+0304;construction de navires et de structures flottantes
+0305;construction de bateaux de plaisance
+0306;construction de matériel ferroviaire roulant
+0307;construction aéronautique et spatiale
+0308;construction de véhicules militaires de combat
+0309;fabrication de motocycles
+0310;fabrication de bicyclettes et de véhicules pour invalides
+0311;fabrication d'autres équipements de transport n.c.a.
+0312;fabrication de meubles de bureau et de magasin
+0313;fabrication de meubles de cuisine
+0314;fabrication de matelas
+0315;fabrication de salles à manger, de salons, de chambres à coucher et de salles de bain
+0316;fabrication de meubles de jardin et d'extérieur
+0317;fabrication d'autres meubles
+0318;frappe de monnaie
+0319;travail du diamant
+0320;travail des autres pierres précieuses & semi-préc.
+0321;fabrication de parures
+0322;fabrication d'articles d'orfèvrerie
+0323;fabrication d'autres articles en métaux précieux
+0324;fabrication d'articles de bijouterie de fantaisie et d'articles similaires
+0325;fabrication d'instruments de musique
+0326;fabrication d'articles de sport
+0327;fabrication de jeux et jouets
+0328;fabrication d'instruments et de fournitures à usage médical et dentaire
+0329;industrie de la brosserie
+0330;autres act. manufacturières non définies ailleurs
+0331;réparation d'ouvrages en métaux
+0332;réparation de machines
+0333;réparation de matériels électroniques et optiques
+0334;réparation de matériels électriques
+0335;construction et réparation de navires
+0336;réparation et maintenance d'aéronefs et d'engins spatiaux
+0337;réparation et maintenance d'autres équipements de transport
+0338;réparation d'autres équipements
+0339;installation de machines et d'équipements industriels
+0340;production d'électricité
+0341;transport d'électricité
+0342;distribution d'électricité
+0343;commerce d'électricité
+0344;production de gaz
+0345;distribution de combustibles gazeux par conduites
+0346;commerce de combustibles gazeux par conduites
+0347;production et distribution de vapeur et d'air conditionné
+0348;captage, traitement et distribution d'eau
+0349;collecte et traitement des eaux usées
+0350;collecte des déchets non dangereux
+0351;collecte des déchets dangereux
+0352;prétraitement avant élimination des déchets non dangereux
+0353;raitement physico-chimique des boues et des déchets liquides
+0354;traitement et élimination des déchets non dangereux, sauf boues et déchets liquides
+0355;autre traitement et élimination des déchets non dangereux
+0356;prétraitement avant élimination des déchets dangereux
+0357;traitement et élimination des déchets dangereux
+0358;démantèlement d'épaves
+0359;tri de matériaux récupérables
+0360;récupération de déchets métalliques
+0361;récupération de déchets inertes
+0362;récupération d'autres déchets triés
+0363;dépollution et autres services de gestion des déchets
+0364;promotion immobilière résidentielle
+0365;promotion immobilière non résidentielle
+0366;construction générale de bâtiments résidentiels
+0367;construction générale d'immeubles de bureaux
+0368;construction générale d'autres bâtiments non résidentiels
+0369;construction de routes et d'autoroutes
+0370;construction de voies ferrées de surface et souterraines
+0371;construction de ponts et de tunnels
+0372;construction de réseaux de distribution d'eau et de gaz
+0373;construction de réseaux d'évacuation des eaux usées
+0374;construction de réseaux pour fluides n.c.a.
+0375;construction de réseaux électriques et de télécommunications
+0376;travaux de dragage
+0377;construction d'ouvrages maritimes et fluviaux, sauf travaux de dragage
+0378;construction d'autres ouvrages de génie civil n.c.a.
+0379;travaux de démolition
+0380;travaux de préparation des sites
+0381;forages et sondages
+0382;travaux d'installation électrotechnique de bâtiment
+0383;travaux d'installation électrotechnique autres que de bâtiment
+0384;travaux de plomberie
+0385;installation de systèmes de chauffage, de climatisation et de ventilation
+0386;travaux d'isolation
+0387;autres travaux d'installation
+0388;plâtrage
+0389;menuiserie
+0390;pose de carrelages
+0391;pose de revêtements de sol en bois
+0392;pose de papiers peints et de revêtements de murs et de sols en d'autres matériaux
+0393;peinture de bâtiments
+0394;peinture de travaux de génie civil
+0395;vitrerie
+0396;autres travaux de finition
+0397;travaux de couverture
+0398;travaux d'étanchéification des murs
+0399;ravalement des façades
+0400;construction de cheminées décoratives et de feux ouverts
+0401;travaux de maçonnerie et de rejointoiement
+0402;travaux de restauration des bâtiments
+0403;pose de chapes
+0404;autres activités de construction spécialisées
+0405;commerce de gros d'automobiles et d'autres véhicules automobiles légers (= 3,5 tonnes)
+0406;intermédiaires du commerce en automobiles et autres véhicules automobiles légers (= 3,5 tonnes)
+0407;commerce de détail d'automobiles et d'autres véhicules automobiles légers (= 3,5 tonnes)
+0408;commerce de gros d'autres véhicules automobiles (> 3,5 tonnes)
+0409;intermédiaires du commerce en autres véhicules automobiles (> 3,5 tonnes)
+0410;commerce de détail d'autres véhicules automobiles (> 3,5 tonnes)
+0411;commerce de remorques, de semi-remorques et de caravanes
+0412;entretien et réparation général d'automobiles et d'autres véhicules automobiles légers (=3,5 tonnes)
+0413;entretien et réparation général d'autres véhicules automobiles (> 3,5 tonnes)
+0414;réparation de parties spécifiques de véhicules automobiles
+0415;réparations de carrosseries
+0416;services spécialisés relatifs au pneu
+0417;lavage de véhicules automobiles
+0418;entretien et réparation de véhicules automobiles n.c.a.
+0419;intermédiaires du commerce et commerce de gros d'équipements de véhicules automobiles
+0420;commerce de détail d'équipements de véhicules automobiles
+0421;intermédiaires du commerce et commerce de gros de motocycles, y compris les pièces et accessoires
+0422;entretien, réparation et commerce de détail de motocycles, y compris les pièces et accessoires
+0423;intermédiaires du commerce en matières premières agricoles, animaux vivants, matières premières text
+0424;intermédiaires du commerce en combustibles, minéraux, métaux et produits chimiques
+0425;intermédiaires du commerce en bois et matériaux de construction
+0426;intermédiaires du commerce en machines, équipements industriels, navires et avions
+0427;intermédiaires du commerce en meubles, articles de ménage et quincaillerie
+0428;intermédiaires du commerce en textiles, habillement, fourrures, chaussures et articles en cuir
+0429;intermédiaires du commerce en denrées alimentaires, en boissons et en tabac
+0430;intermédiaires spécialisés dans le commerce d'autres produits spécifiques
+0431;intermédiaires du commerce en produits divers
+0432;commerce de gros de céréales et de semences
+0433;commerce de gros d'aliments pour le bétail
+0434;commerce de gros d'huiles et de graisses brutes d'origine végétale ou animale
+0435;commerce de gros d'autres produits agricoles
+0436;commerce de gros de tabac non manufacture
+0437;commerce de gros d'aliments pour le bétail et de produits agricoles, assortiment général
+0438;commerce de gros de fleurs et de plantes
+0439;commerce de gros de bétail
+0440;commerce de gros d'animaux vivants, sauf bétail
+0441;commerce de gros de cuirs et de peaux
+0442;commerce de gros de pommes de terre de consommation
+0443;commerce de gros de fruits et de légumes, sauf pommes de terre de consommation
+0444;commerce de gros de viandes et de produits à base de viande, sauf viande de volaille et de gibier
+0445;commerce de gros de viande de volailles et de gibiers
+0446;commerce de gros de produits laitiers et d'oeufs
+0447;commerce de gros d'huiles & de graisses comestibles
+0448;commerce de gros de boissons spiritueux
+0449;commerce de gros de boissons, assortiment général
+0450;commerce de gros de tabac
+0451;commerce de gros de sucre, chocolat, confiserie
+0452;commerce de gros de café, thé, cacao, épices
+0453;commerce de gros de poissons, crustacés et mollusques
+0454;commerce de gros de prod. à base de pommes de terre
+0455;commerce de gros d'aliments pour animaux de compagnie
+0456;commerce de gros d'autres produits alimentaires n.c.a.
+0457;commerce de gros non spécialisé de denrées surgeléesa.
+0458;commerce de gros non spécialisé de denrées non-surgelées, boissons et tabac
+0459;commerce de gros de tissus, d'étoffes et d'articles de mercerie
+0460;commerce de gros de linge de maison et de literie
+0461;commerce de gros d'autres textiles
+0462;commerce de gros de vêtements de travail
+0463;commerce de gros de sous-vêtementsravail
+0464;commerce de gros de vêtements, autres que vêtements de travail et sous-vêtements
+0465;commerce de gros d'accessoires du vêtement
+0466;commerce de gros de chaussures
+0467;commerce de gros d'appareils électroménagers, de radio et de télévision
+0468;commerce de gros de supports enregistrés d'images et de sons
+0469;commerce de gros d'appareils photographiques, cinématographiques et d'autres articles d'optique
+0470;commerce de gros de porcelaine et de verrerie
+0471;commerce de gros de produits d'entretien
+0472;commerce de gros de parfumerie et de produits de beauté
+0473;commerce de gros de produits pharmaceutiques
+0474;commerce de gros de mobilier domestique
+0475;commerce de gros de tapis
+0476;commerce de gros d'appareils d'éclairage
+0477;commerce de gros d'articles d'horlogerie et de bijouterie
+0478;commerce de gros de journaux, livres & périodiques
+0479;commerce de gros de fournitures scolaires et de bureau
+0480;commerce de gros d'articles en papier ou en carton
+0481;commerce de gros d'articles ménagers non électriques
+0482;commerce de gros de cycles
+0483;commerce de gros d'articles de sport et de camping, sauf cycles
+0484;commerce de gros de jeux et de jouets
+0485;commerce de gros maroquinerie & articles de voyage
+0486;commerce de gros d'autres biens domestiques n.c.a.
+0487;commerce de gros d'ordinateurs, d'équipements informatiques périphériques et de logiciels
+0488;commerce de gros de composants et d'équipements électroniques et de télécommunication
+0489;commerce de gros de matériel agricole
+0490;commerce de gros de machines-outils
+0491;commerce de gros de machines pour l'extraction, la construction et le génie civil
+0492;commerce de gros de machines pour l'industrie textile et l'habillement, de machines à coudre et
+0493;commerce de gros de mobilier de bureau
+0494;commerce de gros d'autres machines et équipements de bureau
+0495;commerce de gros de machines pour la production d'aliments, de boissons et de tabac
+0496;commerce de gros de machines d'emballage et d'appareils de pesage
+0497;commerce de gros de matériel électrique, y compris le matériel d'installation
+0498;commerce de gros de matériel de levage et de manutention
+0499;commerce de gros de pompes et de compresseurs
+0500;commerce de gros d'instruments de mesure, de contrôle et de navigation
+0501;commerce de gros de machines et d'appareils de chauffage et de refroidissement à usage industriel
+0502;commerce de gros d'autres machines et équipements n.c.a.
+0503;commerce de gros de combustibles solides, liquides et gazeux et de produits annexes
+0504;commerce de gros de métaux et minerais
+0505;commerce de gros de matériaux de construction, assortiment général
+0506;commerce de gros de bois
+0507;commerce de gros de papiers peints, de peintures et de tissus d'ameublement
+0508;commerce de gros de verre plat
+0509;commerce de gros de carrelages
+0510;commerce de gros d'équipements sanitaires
+0511;commerce de gros d'autres matériaux de construction
+0512;commerce de gros de quincaillerie
+0513;commerce de gros de fournitures et équipements pour plomberie et chauffage
+0514;commerce de gros de produits chimiques industriels
+0515;commerce de gros d'engrais et de produits phytosanitaires
+0516;commerce de gros de diamants et d'autres pierres précieuses
+0517;commerce de gros d'autres produits intermédiaires n.c.a.
+0518;commerce de gros d'épaves de véhicules automobiles et de pièces réutilisables
+0519;commerce de gros de déchets et de débris métalliques et non-métalliques
+0520;commerce de gros de déchets et débris n.c.a.
+0521;commerce de gros non spécialisé
+0522;commerce de détail en magasin non spécialisé de produits surgelés
+0523;commerce de détail en magasin non spécialisé à prédominance alimentaire (surface de vente < 100m²)
+0524;commerce de détail en magasin non spécialisé à prédominance alimentaire (surface entre 100 et 400m²)
+0525;commerce de détail en magasin non spécialisé à prédominance alimentaire(surface entre 400 et 2500m²)
+0526;commerce de détail en magasin non spécialisé à prédominance alimentaire (surface = ou > 2500m²)
+0527;commerce de détail en magasin non spécialisé sans prédominance alimentaire (surface < 2500m²)
+0528;commerce de détail en magasin non spécialisé sans prédominance alimentaire (surface > 2500m²)
+0529;commerce de détail de fruits et de légumes en magasin spécialisé
+0530;commerce de détail de viandes et de produits à base de viande, sauf viande de gibier et de volaille
+0531;commerce de détail de viande de gibier et de volaille en magasin spécialisé
+0532;commerce de détail de poissons, crustacés et mollusques en magasin spécialisé
+0533;commerce de détail de pain et de pâtisserie en magasin spécialisé (dépôt)
+0534;commerce de détail de chocolat et de confiserie en magasin spécialisé
+0535;commerce de détail de vins et de spiritueux en magasin spécialisé
+0536;commerce de détail de boissons en magasin spécialisé, assortiment général
+0537;commerce de détail de produits à base de tabac en magasin spécialisé
+0538;commerce de détail de produits laitiers et d'oeufs en magasin spécialisé
+0539;autres commerces de détail alimentaires en magasins spécialisés n.d.a.
+0540;commerce de détail de carburants automobiles en magasin spécialisé
+0541;commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé
+0542;commerce de détail de matériels de télécommunication en magasin spécialisé
+0543;commerce de détail de matériels audio-vidéo en magasin spécialisé
+0544;commerce de détail de tissus d'habillement en magasin spécialisé
+0545;commerce de détail de linge de maison en magasin spécialisé
+0546;commerce de détail de fils à tricoter et d'articles de mercerie en magasin spécialisé
+0547;commerce de détail d'autres textiles en magasin spécialisé
+0548;commerce de détail de matériaux de construction en magasin spécialisé, assortiment général
+0549;commerce de détail de matériaux de construction et de matériaux de jardin en bois en magasin spéc.
+0550;commerce de détail de carrelages de sols et de murs en magasin spécialisé
+0551;commerce de détail de parquet, de laminés et de revêtement en liège en magasin spécialisé
+0552;commerce de détail de quincaillerie et d'outils en magasin spécialisé
+0553;commerce de détail de peinture et de vernis en magasin spécialisé
+0554;commerce de détail d'articles et de matériels d'installations sanitaires en magasin spécialisé
+0555;commerce de détail d'autres matériaux de construction en magasin spécialisé
+0556;commerce de détail de tapis, de moquettes et de revêtements de murs et de sols en magasin spécialisé
+0557;commerce de détail d'appareils électroménagers en magasin spécialisé
+0558;commerce de détail de mobilier de maison en magasin spécialisé
+0559;commerce de détail d'appareils d'éclairage en magasin spécialisé
+0560;commerce de détail d'appareils ménagers non électriques, de vaisselle, verrerie, porcelaine, poterie
+0561;commerce de détail d'instruments de musique en magasin spécialisé
+0562;commerce de détail d'autres articles de ménage en magasin spécialisé n.c.a.
+0563;commerce de détail de livres en magasin spécialisé
+0564;commerce de détail de journaux et de papeterie en magasin spécialisé
+0565;commerce de détail d'enregistrements musicaux et vidéo en magasin spécialisé
+0566;commerce de détail d'articles de sport en magasin spécialisé
+0567;commerce de détail de jeux et de jouets en magasin spécialisé
+0568;commerce de détail de vêtements pour dame en magasin spécialisé
+0569;commerce de détail de vêtements pour homme en magasin spécialisé
+0570;commerce de détail de vêtements pour bébé et enfant en magasin spécialisé
+0571;commerce de détail de sous-vêtements, de lingerie et de vêtements de bain en magasin spécialisé
+0572;commerce de détail d'accessoires du vêtement en magasin spécialisé
+0573;commerce de détail de vêtements, de sous-vêtements et d'accessoires pour dame, homme, enfant et bébé
+0574;commerce de détail de chaussures en magasin spécialisé
+0575;commerce de détail de maroquinerie et d'articles de voyage en magasin spécialisé
+0576;commerce de détail de produits pharmaceutiques en magasin spécialisé
+0577;commerce de détail d'articles médicaux et orthopédiques en magasin spécialisé
+0578;commerce de détail de parfumerie et de produits de beauté en magasin spécialisé
+0579;commerce de détail de fleurs, de plantes, de graines et d'engrais en magasin spécialisé
+0580;commerce de détail d'animaux de compagnie, d'aliments et d'accessoires pour ces animaux
+0581;commerce de détail d'articles d'horlogerie et de bijouterie en magasin spécialisé
+0582;commerce de détail de combustibles en magasin spécialisé, à l'exclusion des carburants automobiles
+0583;commerce de détail de matériel photographique, d'optique et de précision en magasin spécialisé
+0584;commerce de détail d'armes et de munitions en magasin spécialisé
+0585;commerce de détail d'articles de droguerie et de produits d'entretien en magasin spécialisé
+0586;commerce de détail de cycles en magasin spécialisé
+0587;commerce de détail de souvenirs et d'articles religieux en magasin spécialisé
+0588;commerce de détail d'objets d'art neufs en magasin spécialisé
+0589;commerce de détail d'articles de puériculture en magasin spécialisé, assortiment général
+0590;autre commerce de détail de biens neufs en magasin spécialisé n.c.a.
+0591;commerce de détail d'antiquités en magasin
+0592;commerce de détail de vêtements d'occasion en magasin
+0593;commerce de détail de biens d'occasion en magasin, sauf vêtements d'occasion
+0594;commerce de détail alimentaire sur éventaires et marchés
+0595;commerce de détail de textiles, d'habillement et de chaussures sur éventaires et marchés
+0596;autres commerces de détail sur éventaires et marchés
+0597;commerce de détail par correspondance ou par Internet
+0598;autres commerces de détail hors magasin, éventaires ou marchés
+0599;transport ferroviaire de voyageurs autre qu'urbain et suburbain
+0600;transports ferroviaires de fret
+0601;transports urbains et suburbains de voyageurs
+0602;transports de voyageurs par taxis
+0603;autres transports terrestres de voyageurs n.c.a.
+0604;transports routiers de fret, sauf services de déménagement
+0605;services de déménagement
+0606;transports par conduites
+0607;transports maritimes et côtiers de passagers
+0608;transports maritimes et côtiers de fret
+0609;transports fluviaux de passagers
+0610;transports fluviaux de fret
+0611;transports aériens de passagers
+0612;transports aériens de fret
+0613;transports spatiaux
+0614;entreposage et stockage, y compris frigorifique
+0615;services auxiliaires des transports terrestres
+0616;services auxiliaires des transports par eau
+0617;services auxiliaires des transports aériens
+0618;manutention portuaire
+0619;manutention autre que portuaire
+0620;autres services auxiliaires des transports
+0621;activités de poste dans le cadre d'une obligation de service universel
+0622;autres activités de poste et de courrier
+0623;hôtels et hébergement similaire
+0624;auberges pour jeunes
+0625;centres et villages de vacances
+0626;gîtes de vacances, appartements et meublés de vacances
+0627;chambres d'hôtes
+0628;hébergement touristique et autre hébergement de courte durée n.c.a.
+0629;terrains de camping et parcs pour caravanes ou véhicules de loisirs
+0630;autres hébergements
+0631;restauration à service complet
+0632;restauration à service restreint
+0633;services des traiteurs
+0634;autres services de restauration
+0635;cafés et bars
+0636;discothèques, dancings et similaires
+0637;autres débits de boissons
+0638;édition de livres
+0639;édition de répertoires et de fichiers d'adresses
+0640;édition de journaux
+0641;édition de revues et périodiques
+0642;autres activités édition
+0643;édition de jeux électroniques
+0644;édition d'autres logiciels
+0645;production de films cinématographiques
+0646;production de films pour la télévision
+0647;production de films autres que cinématographiques et pour la télévision
+0648;production de programmes de télévision
+0649;post-production de films cinématographiques, de vidéo et de programmes de télévision
+0650;distribution de films cinématographiques, de vidéo et de programmes de télévision
+0651;projection de films cinématographiques
+0652;production d'enregistrements sonores
+0653;studios d'enregistrements sonores
+0654;édition musicale
+0655;autres services d'enregistrements sonores
+0656;diffusion de programmes radio
+0657;programmation de télévision et télédiffusion
+0658;télécommunications filaires
+0659;télécommunications sans fil
+0660;télécommunications par satellite
+0661;autres activités de télécommunication
+0662;programmation informatique
+0663;conseil informatique
+0664;gestion d'installations informatiques
+0665;autres activités informatiques
+0666;traitement de données, hébergement et activités connexes
+0667;portails internet
+0668;agences de presse
+0669;autres services d'information n.c.a.
+0670;banques centrales
+0671;autres intermédiations monétaires
+0672;holdings financiers
+0673;fonds de placement et entités financières similaires
+0674;leasing financier
+0675;octroi de crédit à la consommation
+0676;octroi de crédit hypothécaire
+0677;autre distribution de crédit
+0678;activités d'affacturage (factoring)
+0679;activités des sociétés de bourse
+0680;autres activités des services financiers
+0681;opérations directes d'assurance vie
+0682;activités des entreprises d'assurances multibranches à prédominance vie
+0683;opérations directes d'assurance non-vie
+0684;activités des entreprises d'assurances multibranches à prédominance non-vie
+0685;réassurance
+0686;fonds pension
+0687;administration de marchés financiers
+0688;courtage de valeurs mobilières et de marchandises
+0689;activités des agents et courtiers en services bancaires
+0690;autres activités auxiliaires de services financiers n.c.a., hors assurance et caisses de retraite
+0691;évaluation des risques et dommages
+0692;activités des agents et courtiers d'assurances
+0693;autres activités auxiliaires d'assurance et de caisses de retraite
+0694;gestion de fonds
+0695;activités des marchands de biens immobiliers
+0696;location et exploitation de biens immobiliers résidentiels propres ou loués, sauf logements sociaux
+0697;location et exploitation de logements sociaux
+0698;location et exploitation de biens immobiliers non résidentiels propres ou loués, sauf terrains
+0699;location et exploitation de terrains
+0700;intermédiation en achat, vente et location de biens immobiliers pour compte de tiers
+0701;estimation et évaluation de biens immobiliers pour compte de tiers
+0702;administration de biens immobiliers résidentiels pour compte de tiers
+0703;administration de biens immobiliers non résidentiels pour compte de tiers
+0704;activités des avocats
+0705;activités des notaires
+0706;activités des huissiers de justice
+0707;autres activités juridiques
+0708;activités des experts-comptables et des conseils fiscaux
+0709;activités des comptables et des comptables-fiscalistes
+0710;réviseurs d'entreprises
+0711;activités des sièges sociaux
+0712;conseil en relations publiques et en communication
+0713;conseil pour les affaires et autres conseils de gestion
+0714;activités d'architecture de construction
+0715;activités d'architecture d'intérieur
+0716;activités d'architecture d'urbanisme, de paysage et de jardin
+0717;activités d'ingénierie et de conseils techniques, sauf activités des géomètres
+0718;bureau de géomètre
+0719;contrôle technique des véhicules automobiles
+0720;autres activités de contrôle et analyses techniques
+0721;recherche-développement en biotechnologie
+0722;recherche-développement en autres sciences physiques et naturelles
+0723;recherche-développement en sciences humaines et sociales
+0724;activités des agences de publicité
+0725;régie publicitaire de médias
+0726;études de marché et sondages d'opinion
+0727;création de modèles pour les biens personnels et domestiques
+0728;activités de design industriel
+0729;activités de design graphique
+0730;décoration d'intérieur
+0731;décoration d'étalage
+0732;autres activités spécialisées de design
+0733;production photographique, sauf activités des photographes de presse
+0734;activités des photographes de presse
+0735;autres activités photographiques
+0736;traduction et interprétation
+0737;activités des agents et représentants d'artistes, de sportifs et d'autres personnalités publiques
+0738;autres activités spécialisées, scientifiques et techniques
+0739;activités vétérinaires
+0740;location et location-bail d'automobiles et d'autres véhicules automobiles légers (< 3,5 tonnes)
+0741;location et location-bail de camions et d'autres véhicules automobiles lourds (> 3,5 ton)
+0742;location et location-bail d'articles de loisirs et de sport
+0743;location de vidéocassettes et de disques vidéo
+0744;location et location-bail de machines-outils, de matériel et d'outils à main pour le bricolage
+0745;location et location-bail de téléviseurs et d'autres appareils audiovisuels
+0746;location/location-bail de vaisselle, couverts, verrerie, articles pour la cuisine, appareils électr.
+0747;location et location-bail de textiles, d'habillement, de bijoux et de chaussures
+0748;location et location-bail de matériel médical et paramédical
+0749;location et location-bail de fleurs et de plantes
+0750;location et location-bail d'autres biens personnels et domestiques n.c.a.
+0751;location et location-bail de machines et d'équipements agricoles
+0752;location et location-bail de machines et d'équipements pour la construction
+0753;location et location-bail de machines de bureau et de matériel informatique
+0754;location et location-bail de matériels de transport par eau
+0755;location et location-bail de matériels de transport aérien
+0756;location et location-bail de machines à sous/machines de jeux/machines automat. de vente de produits
+0757;location et location-bail de tentes
+0758;location et location-bail de caravanes et de motorhomes
+0759;location et location-bail de conteneurs à usage d'habitation, de bureau et similaires
+0760;location et location-bail d'autres machines, équipements et biens matériels
+0761;location-bail de propriété intellectuelle et similaires, excl.les oeuvres soumises au droit d'auteur
+0762;activités des agences de placement de main-d'oeuvre
+0763;agences d'intérimaires
+0764;autre mise à disposition de ressources humaines
+0765;agences de voyage
+0766;activités des voyagistes
+0767;services d'information touristique
+0768;autres services de réservation
+0769;entreprise de gardiennage et service de sécurité
+0770;activités liées aux systèmes de sécurité
+0771;activités d'enquête
+0772;activités combinées de soutien lié aux bâtiments
+0773;nettoyage courant des bâtiments
+0774;autres activités de nettoyage des bâtiments: nettoyage industriel
+0775;autres activités de nettoyage
+0776;services d'aménagement paysager
+0777;services administratifs combinés de bureau
+0778;secrétariats
+0779;activités des centres d'appels
+0780;organisation de salons professionnels et de congrès
+0781;activités des agences de recouvrement de factures et des sociétés d'information financière
+0782;conditionnement à façon
+0783;autres services aux entreprises
+0784;administration publique fédérale
+0785;administration communautaire et régionale
+0786;administration provinciale
+0787;administration communale, à l'excl. des CPAS
+0788;centres Publics d'Action Sociale (CPAS)
+0789;autre administration publique générale
+0790;administration publique de la santé, de la formation, de la culture et des autres services sociaux
+0791;administration publique (tutelle) des activités économiques
+0792;affaires étrangères
+0793;défense
+0794;tribunaux
+0795;établissements pénitentiaires
+0796;autres activités relatives à la justice
+0797;police fédérale
+0798;police locale
+0799;autres activités d'ordre public et de sécurité civile
+0800;services du feu
+0801;sécurité sociale obligatoire, à l'exclusion des mutuelles
+0802;mutuelles et caisses d'assurance soins
+0803;autres organismes de sécurité sociale
+0804;Enseignement maternel ordinaire communautaire
+0805;enseignement maternel ordinaire provincial subventionné
+0806;enseignement maternel ordinaire communal subventionné
+0807;enseignement maternel ordinaire libre subventionné
+0808;enseignement maternel spécialisé organisé par les pouvoirs publics
+0809;enseignement maternel spécialisé libre subventionné
+0810;enseignement maternel n.c.a.
+0811;enseignement primaire ordinaire communautaire
+0812;enseignement primaire ordinaire provincial subventionné
+0813;enseignement primaire ordinaire communal subventionné
+0814;enseignement primaire ordinaire libre subventionné
+0815;enseignement primaire spécialisé organisé par les pouvoirs publics
+0816;enseignement primaire spécialisé libre subventionné
+0817;alphabétisation des adultes
+0818;enseignement primaire ordinaire n.c.a.
+0819;enseignement secondaire général ordinaire communautaire
+0820;enseignement secondaire général ordinaire provincial subventionné
+0821;enseignement secondaire général ordinaire communal subventionné
+0822;enseignement secondaire général ordinaire libre subventionné
+0823;enseignement secondaire ordinaire général n.c.a.
+0824;enseignement secondaire technique et professionnel ordinaire communautaire
+0825;enseignement secondaire technique et professionnel ordinaire provincial subventionné
+0826;enseignement secondaire technique et professionnel ordinaire communal subventionné
+0827;enseignement secondaire technique et professionnel ordinaire libre subventionné
+0828;enseignement secondaire spécialisé organisé par les pouvoirs publics
+0829;enseignement secondaire spécialisé libre subventionné
+0830;enseignement secondaire technique, professionnel et spécialisé n.c.a.
+0831;enseignement post-secondaire non supérieur
+0832;enseignement supérieur organisé par les pouvoirs publics
+0833;enseignement supérieur libre subventionné
+0834;enseignement supérieur n.c.a.
+0835;enseignement de disciplines sportives et d'activités de loisirs
+0836;enseignement culturel
+0837;auto-écoles
+0838;écoles de pilotage de bateaux et d'avions
+0839;enseignement de promotion sociale
+0840;formation professionnelle
+0841;formation socio-culturelle
+0842;autres formes d'enseignement
+0843;activités des Centres Psycho-Médico-Sociaux (P.M.S.)
+0844;autres services de soutien à l'enseignement
+0845;activités des hôpitaux généraux, sauf hôpitaux gériatriques et spécialisés
+0846;activités des hôpitaux gériatriques
+0847;activités des hôpitaux spécialisés
+0848;activités des hôpitaux psychiatriques
+0849;autres activités hospitalières
+0850;activités des médecins généralistes
+0851;activités des médecins spécialistes
+0852;pratique dentaire
+0853;activités des laboratoires médicaux
+0854;activités des centres de collecte de sang, des banques de sang et d'organes
+0855;ambulances
+0856;activités relatives à la santé mentale, sauf hôpitaux et maisons de soins psychiatriques
+0857;activités de révalidation ambulatoire
+0858;activités des praticiens de l'art infirmier
+0859;activités des sages-femmes
+0860;autres activités pour la santé humaine n.c.a.
+0861;activités des maisons de repos et de soins (M.R.S.)
+0862;autres activités de soins infirmiers résidentiels
+0863;activités de soins résidentiels pour mineurs avec un handicap mental
+0864;activités de soins résidentiels pour adultes avec un handicap mental
+0865;activités de soins résidentiels pour personnes avec un problème psychiatrique
+0866;activités de soins résidentiels pour personnes toxicodépendantes
+0867;activités des habitations protégées pour personnes avec un problème psychiatrique
+0868;autres activités de soins résidentiels pour personnes avec un handicap mental, un problème psychiatr
+0869;activités des maisons de repos pour personnes âgées (M.R.P.A.)
+0870;activités des résidences services pour personnes âgées
+0871;activités de soins résidentiels pour mineurs avec un handicap moteur
+0872;activités de soins résidentiels pour adultes avec un handicap moteur
+0873;autres activités de soins résidentiels pour personnes âgées ou avec un handicap moteur
+0874;services d'aide à la jeunesse avec hébergement
+0875;services sociaux généraux avec hébergement
+0876;autres activités de soins résidentiels n.c.a.
+0877;activités des aides familiales à domicile, sauf soins à domicile
+0878;activités des centres de jour et de services pour personnes âgées
+0879;activités des centres de jour pour mineurs avec un handicap moteur, y compris services ambulatoires
+0880;activités des centres de jour pour adultes avec un handicap moteur, y compris services ambulatoires
+0881;autre action sociale sans hébergement pour personnes âgées et pour personnes avec un handicap moteur
+0882;activités des crèches et des garderies d'enfants
+0883;activités des gardiennes d'enfants
+0884;autre action sociale sans hébergement pour jeunes enfants
+0885;activités des centres de jour pour mineurs avec un handicap mental, y compris services ambulatoires
+0886;activités des centres de jour pour adultes avec un handicap mental, y compris services ambulatoires
+0887;action sociale ambulatoire pour personnes toxicodépendantes
+0888;services d'aide à la jeunesse sans hébergement
+0889;activités des entreprises de travail adapté
+0890;services sociaux généraux sans hébergement
+0891;autres formes d'action sociale sans hébergement n.c.a.
+0892;réalisation de spectacles par des artistes indépendants
+0893;réalisation de spectacles par des ensembles artistiques
+0894;promotion et organisation de spectacles vivants
+0895;conception et réalisation de décors
+0896;services spécialisés du son, de l'image et de l'éclairage
+0897;autres activités de soutien au spectacle vivant
+0898;création artistique, sauf activités de soutien
+0899;activités de soutien à la création artistique
+0900;gestion de salles de théâtre, de concerts et similaires
+0901;gestion de centres culturels et de salles multifonctionnelles à vocation culturelle
+0902;gestion des bibliothèques, des médiathèques et des ludothèques
+0903;gestion des archives publiques
+0904;gestion des musées
+0905;gestion des sites et monuments historiques et des attractions touristiques similaires
+0906;gestion des jardins botaniques et zoologiques
+0907;gestion et conservation des sites naturels
+0908;organisation de jeux de hasard et d'argent
+0909;gestion d'installations sportives
+0910;activités de clubs de football
+0911;activités de clubs de tennis
+0912;activités de clubs d'autres sports de ballon
+0913;activités de clubs cyclistes
+0914;activités de clubs de sports de combat
+0915;activités de clubs de sports nautiques
+0916;activités de clubs équestres
+0917;activités de clubs d'athlétisme
+0918;activités de clubs d'autres sports
+0919;activités des centres de culture physique
+0920;activités des ligues et des fédérations sportives
+0921;activités des sportifs indépendants
+0922;autres activités sportives n.c.a.
+0923;activités foraines
+0924;activités des parcs d'attractions et des parcs à thèmes
+0925;exploitation de salles de billard et de snooker
+0926;exploitation de domaines récréatifs
+0927;autres activités récréatives et de loisirs n.c.a.
+0928;activités des organisations patronales et économiques
+0929;activités d'organisations professionnelles
+0930;activités de syndicats de salaries
+0931;activités des organisations religieuses et philosophiques
+0932;organisations politiques
+0933;associations de jeunesse
+0934;associations et mouvements pour adultes
+0935;associations pour la prévention de la santé
+0936;associations pour l'environnement et la mobilité
+0937;associations pour la coopération au développement
+0938;autres associations n.c.a.
+0939;réparation d'ordinateurs et d'équipements périphériques
+0940;réparation d'équipements de communication
+0941;réparation de produits électroniques grand public
+0942;réparation d'appareils électroménagers et d'équipements pour la maison et le jardin
+0943;réparation de chaussures et d'articles en cuir
+0944;réparation de meubles et d'équipements du foyer
+0945;réparation d'articles d'horlogerie et de bijouterie
+0946;réparation d'autres biens personnels et domestiques
+0947;activités des blanchisseries industrielles
+0948;activités des blanchisseries et des salons-lavoirs pour particuliers
+0949;coiffure
+0950;instituts de beauté
+0951;soins funéraires
+0952;gestion de cimetières et crématoriums
+0953;entretien corporel
+0954;services de rencontres
+0955;services de tatouage et de piercing
+0956;services de soins pour animaux de compagnie, sauf soins vétérinaires
+0957;activités de dressage pour animaux de compagnie
+0958;hébergement d'animaux de compagnie
+0959;autres services personnels
+0960;association de nature diverse
+0961;activités des ménages en tant qu'employeurs de personnel domestique
+0962;activités indifférenciées des ménages en tant que producteurs de biens pour usage propre
+0963;activités indifférenciées des ménages en tant que producteurs de services pour usage propre
+0964;organismes extra-territoriaux
+0965;autres services n.d.a. ou activités mal désignées
